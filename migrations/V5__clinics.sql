@@ -4,3 +4,4 @@ CREATE TABLE clinics (
 );
 ALTER TABLE clinics ADD COLUMN note_2 TEXT;
 ALTER TABLE clinics ADD COLUMN note_3 TEXT;
+ALTER TABLE clinics ADD COLUMN note_4 TEXT;
