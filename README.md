@@ -65,3 +65,5 @@ base branch's and the pull request's - draws them and what changed between them,
 with how risky each is, and posts it all as a comment on the pull request, one comment kept up to
 date push after push, with a check run beside the commit. No workflow, no secret and no token are
 needed; [`.github/workflows/build.yml`](.github/workflows/build.yml) only builds the application.
+
+<!-- release check 2026-12-28 -->
