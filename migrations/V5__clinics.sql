@@ -3,3 +3,4 @@ CREATE TABLE clinics (
   name TEXT NOT NULL
 );
 ALTER TABLE clinics ADD COLUMN note_2 TEXT;
+ALTER TABLE clinics ADD COLUMN note_3 TEXT;
